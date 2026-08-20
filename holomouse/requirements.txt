@@ -1,0 +1,2 @@
+mediapipe>=1.0,<2
+PyAutoGUI>=0.9.54
